@@ -3,48 +3,12 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>ASCII Eyes — Coding at its Peak</title>
-<meta name="description" content="A video turned into living ASCII characters. The eyes blink, move, and rebuild themselves from scattered code." />
+<title>ASCII Eyes</title>
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="page">
-    <header class="top">
-      <h1>Coding at its Peak</h1>
-      <p class="sub">ASCII&nbsp;EYES</p>
-    </header>
-
-    <main class="stage-wrap">
-      <section class="stage" id="stage" aria-label="ASCII eyes animation">
-        <canvas id="scene"></canvas>
-        <div class="vignette" aria-hidden="true"></div>
-        <div class="drop-hint" id="dropHint">Drop your video here</div>
-      </section>
-
-      <p class="status" id="status">Loading…</p>
-
-      <div class="controls">
-        <label class="btn primary" for="fileInput">Upload Video</label>
-        <input id="fileInput" type="file" accept="video/*" hidden />
-        <button class="btn" id="scatterBtn" type="button">Replay Scatter</button>
-        <button class="btn" id="pauseBtn" type="button">Pause</button>
-        <button class="btn" id="fullBtn" type="button">Fullscreen</button>
-      </div>
-
-      <p class="hint">
-        Put a close-up eyes video named <strong>video.mp4</strong> in the same folder as
-        <strong>index.html</strong> and it will play automatically as ASCII.
-        You can also drop any video onto the page to preview it instantly.
-        Move your mouse or finger through the eyes to scatter the code.
-      </p>
-    </main>
-
-    <footer class="foot">HTML · CSS · JavaScript — no library, runs on any web hosting</footer>
-  </div>
-
-  <!-- Hidden source video. video.mp4 sits next to index.html on the hosting. -->
-  <video id="sourceVideo" src="video.mp4" muted loop playsinline preload="auto" hidden></video>
-
-  <script src="script.js"></script>
+<canvas id="scene"></canvas>
+<video id="sourceVideo" src="video.mp4" muted loop playsinline autoplay preload="auto" hidden></video>
+<script src="script.js"></script>
 </body>
 </html>
